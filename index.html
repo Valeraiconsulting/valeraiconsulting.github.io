@@ -36,7 +36,8 @@ nav a{text-decoration:none;padding:10px 0}.fb{display:inline-flex;align-items:ce
     <a class="logo" href="#top">Valer<span>.Ai</span></a>
     <nav aria-label="Main">
       <a href="#services">Services</a>
-      <a href="#how">How it works</a>
+      <a href="#website">Get a website</a>
+<a href="#how">How it works</a>
       <a href="#contact">Contact</a>
       <a class="fb" href="https://www.facebook.com/share/152GusctyCo/" target="_blank" rel="noopener"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V8.9c0-.6.3-.9.5-.9z"/></svg>Facebook</a>
     </nav>
@@ -110,6 +111,38 @@ nav a{text-decoration:none;padding:10px 0}.fb{display:inline-flex;align-items:ce
 </section>
 
 <style>
+.web{background:var(--card)}
+.web .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.why{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:14px}
+.why li{font-size:22px;font-weight:800;padding-left:42px;position:relative}
+.why li::before{content:"\2713";position:absolute;left:0;color:var(--pink);font-weight:900;font-size:28px;line-height:1.1}
+.formbox{background:var(--navy);color:#F4F2EE;border-radius:20px;padding:32px;border-top:8px solid var(--pink)}
+.formbox h3{font-size:clamp(28px,3.2vw,36px);font-weight:900;line-height:1.15}
+.formbox p{margin-top:12px;font-size:21px;color:#E3E6EE}
+.formbox .btn{margin-top:24px;width:100%;font-size:24px}
+@media(max-width:760px){.web .wrap{grid-template-columns:1fr}}
+</style>
+<section class="sec web" id="website">
+<div class="wrap">
+<div>
+<h2>Need a website for your business?</h2>
+<p class="lead">I build mobile-friendly websites for Southwest Florida businesses, designed to turn visitors into calls, bookings, and customers.</p>
+<ul class="why">
+<li>Help customers find you when they search online</li>
+<li>Look credible and professional on every phone, tablet, and computer</li>
+<li>Get more calls, bookings, and quote requests</li>
+<li>Own your website code, with lessons available so you can update it yourself</li>
+</ul>
+</div>
+<div class="formbox">
+<h3>Step 1: Fill out the Website Project Intake Form</h3>
+<p>Tell me about your business, your goals, and the look you want, then upload your logo and photos. Skip anything you're unsure of, and we'll go over it together.</p>
+<a class="btn fill" href="https://docs.google.com/forms/d/e/1FAIpQLSfV2HF3-xgtwhIkr9A6TdUjfW5A4_LnZntFYxPyJ_v1BTBrZg/viewform" target="_blank" rel="noopener">Start my website</a>
+</div>
+</div>
+</section>
+
+<style>
 .how{background:var(--navy);color:#F4F2EE}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px;margin-top:36px}
 .step b{display:flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:50%;background:var(--pink);color:#fff;font-size:30px;font-weight:900}
@@ -150,7 +183,8 @@ const biz=[
  ['Find where AI fits','We look at how your team spends its day and find the tasks AI can take over.'],
  ['Automate repetitive work','Train AI to handle emails, scheduling, paperwork, and data entry, so your team can spend that time with clients.'],
  ['Custom automated systems','AI agents, calculators, and workflows built around your business that run on their own.'],
- ['Team training','Your team learns to use and run these tools themselves.']
+ ['Business websites','Mobile-friendly websites that bring in calls and customers. Start with the intake form below.'],
+['Team training','Your team learns to use and run these tools themselves.']
 ];
 const ind=[
  ['Getting started with AI','Learn AI tools from the ground up, in plain language.'],
