@@ -52,8 +52,16 @@ nav a{text-decoration:none;padding:10px 0}.fb{display:inline-flex;align-items:ce
 .chip{display:inline-block;margin-top:24px;padding:10px 20px;border:3px solid var(--pink);border-radius:12px;font-size:clamp(20px,2.4vw,26px);font-weight:900}
 .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
 .ctas .btn:not(.fill){color:#F4F2EE}
-.photo{width:100%;max-width:460px;justify-self:center;aspect-ratio:1;border-radius:50%;border:10px solid var(--pink);object-fit:cover}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.photo{max-width:300px;order:-1}}
+.side{display:grid;gap:20px;justify-items:center}
+.photo{width:100%;max-width:230px;aspect-ratio:1;border-radius:50%;border:8px solid var(--pink);object-fit:cover}
+.mini{width:100%;background:#262E44;border-radius:20px;padding:24px;border-top:8px solid var(--pink)}
+.mini h2{font-size:clamp(28px,3vw,36px);font-weight:900;line-height:1.1}
+.mini ol{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px}
+.mini li{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;font-size:19px;color:#E3E6EE}
+.mini li b{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--pink);color:#fff;font-size:22px;font-weight:900}
+.mini li strong{display:block;color:#fff;font-size:22px;font-weight:900;line-height:1.2}
+.mini .btn{margin-top:20px;width:100%}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.side{order:-1}}
 </style>
 <section class="hero" id="top">
   <div class="wrap">
@@ -66,7 +74,14 @@ nav a{text-decoration:none;padding:10px 0}.fb{display:inline-flex;align-items:ce
         <a class="btn" href="mailto:vcarouth@gmail.com">Email me</a>
       </div>
     </div>
-    <img class="photo" src="headshot.jpg" alt="Valerie Carouthers, founder of Valer.Ai Consulting">
+    <div class="side">
+<img class="photo" src="headshot.jpg" alt="Valerie Carouthers, founder of Valer.Ai Consulting">
+<div class="mini">
+<h2>How it works</h2>
+<ol id="heroSteps"></ol>
+<a class="btn fill" href="#website">Need a website? Start here</a>
+</div>
+</div>
   </div>
 </section>
 
@@ -200,6 +215,7 @@ const steps=[
  ['Use it on your own','You leave with skills and steps you can repeat.']
 ];
 document.getElementById('steps').innerHTML=steps.map(([h,p],i)=>`<div class="step"><b>${i+1}</b><h3>${h}</h3><p>${p}</p></div>`).join('');
+document.getElementById('heroSteps').innerHTML=steps.map(([h,p],i)=>`<li><b>${i+1}</b><span><strong>${h}</strong>${p}</span></li>`).join('');
 document.getElementById('yr').textContent=new Date().getFullYear();
 }
 </script>
