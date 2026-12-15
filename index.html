@@ -36,7 +36,7 @@ nav a{text-decoration:none;padding:10px 0}.fb{display:inline-flex;align-items:ce
     <a class="logo" href="#top">Valer<span>.Ai</span></a>
     <nav aria-label="Main">
       <a href="#services">Services</a>
-      <a href="#website">Get a website</a>
+      <a href="#get-started">Get started</a>
 <a href="#how">How it works</a>
       <a href="#contact">Contact</a>
       <a class="fb" href="https://www.facebook.com/share/152GusctyCo/" target="_blank" rel="noopener"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V8.9c0-.6.3-.9.5-.9z"/></svg>Facebook</a>
@@ -79,7 +79,7 @@ nav a{text-decoration:none;padding:10px 0}.fb{display:inline-flex;align-items:ce
 <div class="mini">
 <h2>How it works</h2>
 <ol id="heroSteps"></ol>
-<a class="btn fill" href="#website">Need a website? Start here</a>
+<a class="btn fill" href="#get-started">Get started: pick your form</a>
 </div>
 </div>
   </div>
@@ -127,7 +127,11 @@ nav a{text-decoration:none;padding:10px 0}.fb{display:inline-flex;align-items:ce
 
 <style>
 .web{background:var(--card)}
-.web .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.forms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:32px}
+.formbox{display:flex;flex-direction:column}
+.formbox .why li{font-size:20px;color:#F4F2EE}
+.formbox .btn{margin-top:auto}
+.formbox p{margin-bottom:24px}
 .why{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:14px}
 .why li{font-size:22px;font-weight:800;padding-left:42px;position:relative}
 .why li::before{content:"\2713";position:absolute;left:0;color:var(--pink);font-weight:900;font-size:28px;line-height:1.1}
@@ -135,24 +139,42 @@ nav a{text-decoration:none;padding:10px 0}.fb{display:inline-flex;align-items:ce
 .formbox h3{font-size:clamp(28px,3.2vw,36px);font-weight:900;line-height:1.15}
 .formbox p{margin-top:12px;font-size:21px;color:#E3E6EE}
 .formbox .btn{margin-top:24px;width:100%;font-size:24px}
-@media(max-width:760px){.web .wrap{grid-template-columns:1fr}}
 </style>
-<section class="sec web" id="website">
+<section class="sec web" id="get-started">
 <div class="wrap">
-<div>
-<h2>Need a website for your business?</h2>
-<p class="lead">I build mobile-friendly websites for Southwest Florida businesses, designed to turn visitors into calls, bookings, and customers.</p>
+<h2>Get started: pick the form that fits you</h2>
+<p class="lead">Each form takes just a few minutes. Skip anything you're unsure of, and we'll go over it together at your first session, which is 20% off.</p>
+<div class="forms">
+<div class="formbox" id="website">
+<h3>Need a website?</h3>
 <ul class="why">
-<li>Help customers find you when they search online</li>
-<li>Look credible and professional on every phone, tablet, and computer</li>
+<li>Help customers find you online</li>
+<li>Look professional on every phone, tablet, and computer</li>
 <li>Get more calls, bookings, and quote requests</li>
-<li>Own your website code, with lessons available so you can update it yourself</li>
 </ul>
-</div>
-<div class="formbox">
-<h3>Step 1: Fill out the Website Project Intake Form</h3>
-<p>Tell me about your business, your goals, and the look you want, then upload your logo and photos. Skip anything you're unsure of, and we'll go over it together.</p>
+<p>Tell me about your business, your goals, and the look you want, then upload your logo and photos.</p>
 <a class="btn fill" href="https://docs.google.com/forms/d/e/1FAIpQLSfV2HF3-xgtwhIkr9A6TdUjfW5A4_LnZntFYxPyJ_v1BTBrZg/viewform" target="_blank" rel="noopener">Start my website</a>
+</div>
+<div class="formbox" id="social">
+<h3>Want AI as your social media assistant?</h3>
+<ul class="why">
+<li>Plan a month of posts in minutes</li>
+<li>Write captions, create graphics, and make Reels with AI</li>
+<li>Post consistently without it taking over your day</li>
+</ul>
+<p>Tell me your platforms, goals, and style, and whether you want to learn it yourself or have it set up for you.</p>
+<a class="btn fill" href="https://docs.google.com/forms/d/e/1FAIpQLSeRxPUbs9Pnd1nfM9GTHmnBmcu8foe2TPNKSDoRUD_XtZ39bg/viewform" target="_blank" rel="noopener">Get my social media help</a>
+</div>
+<div class="formbox" id="visibility">
+<h3>Want more customers to find your business?</h3>
+<ul class="why">
+<li>Show up higher on Google and Google Maps</li>
+<li>Get more reviews, and answer them faster with AI</li>
+<li>Turn searches into calls, visits, and sales</li>
+</ul>
+<p>Tell me where your business shows up online today and what you want to improve.</p>
+<a class="btn fill" href="https://docs.google.com/forms/d/e/1FAIpQLSfc_ERap5hbvxQzNmrPmq5zZ17CZc0DjR91acAzbFeSTOH4sw/viewform" target="_blank" rel="noopener">Boost my visibility</a>
+</div>
 </div>
 </div>
 </section>
@@ -198,14 +220,15 @@ const biz=[
  ['Find where AI fits','We look at how your team spends its day and find the tasks AI can take over.'],
  ['Automate repetitive work','Train AI to handle emails, scheduling, paperwork, and data entry, so your team can spend that time with clients.'],
  ['Custom automated systems','AI agents, calculators, and workflows built around your business that run on their own.'],
- ['Business websites','Mobile-friendly websites that bring in calls and customers. Start with the intake form below.'],
+ ['Business websites','Mobile-friendly websites that bring in calls and customers. Start with the website form below.'],
+['Get found online','Show up on Google and Google Maps, and get more reviews. Start with the visibility form below.'],
 ['Team training','Your team learns to use and run these tools themselves.']
 ];
 const ind=[
  ['Getting started with AI','Learn AI tools from the ground up, in plain language.'],
  ['Writing and email','Draft emails, posts, and documents faster while keeping your own voice.'],
  ['Everyday tasks','Use AI for scheduling, planning, research, and organizing.'],
- ['Social media content','Plan posts, write captions, and create graphics with AI tools.']
+ ['Social media content','Plan posts, write captions, and create graphics with AI tools. Start with the social media form below.']
 ];
 document.getElementById('biz').innerHTML=biz.map(card).join('');
 document.getElementById('ind').innerHTML=ind.map(card).join('');
