@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Valer.Ai Consulting</title>
 <meta name="claude:search" content="One-page business website for Valer.Ai Consulting, an in-person AI consulting service for individuals and small businesses in Southwest Florida. Visitors read about the services, see a first-session discount, and find a phone number and email to book. Bold navy and pink design with a headshot.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<meta property="og:title" content="Valer.Ai Consulting">
+<meta property="og:image" content="https://valeraiconsulting.com/logo.png">
 <meta name="description" content="Valer.Ai Consulting: in-person AI consulting for individuals and small businesses in Southwest Florida. First session 20% off.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&display=swap">
@@ -28,12 +32,14 @@ header{position:sticky;top:0;z-index:5;background:var(--navy);color:#F4F2EE}
 header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
 .logo{font-size:32px;font-weight:900;letter-spacing:-1px;text-decoration:none;line-height:1}
 .logo span{color:var(--pink)}
+.logo{display:inline-flex;align-items:center;gap:10px}
+.logo img{height:56px;width:auto}
 nav{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:18px}
 nav a{text-decoration:none;padding:10px 0}.fb{display:inline-flex;align-items:center;gap:6px}nav a:hover{color:var(--pink)}
 </style>
 <header>
   <div class="wrap">
-    <a class="logo" href="#top">Valer<span>.Ai</span></a>
+    <a class="logo" href="#top"><img src="logo.png" alt="" width="64" height="56">Valer<span>.Ai</span></a>
     <nav aria-label="Main">
       <a href="#services">Services</a>
       <a href="#get-started">Get started</a>
@@ -225,6 +231,7 @@ nav a{text-decoration:none;padding:10px 0}.fb{display:inline-flex;align-items:ce
 <style>
 .contact{background:var(--pink);color:#fff;text-align:center}
 .contact h2{color:#fff}
+.clogo{display:block;width:min(260px,60%);height:auto;margin:0 auto 16px;background:#fff;border-radius:50%;padding:14px;aspect-ratio:1;object-fit:contain}
 .contact .big{display:block;margin-top:18px;font-size:clamp(30px,5vw,54px);font-weight:900;text-decoration:none;line-height:1.15;overflow-wrap:anywhere}
 .contact .chip{border-color:#fff;margin-top:28px}
 .fbbtn{margin-top:28px;gap:10px;background:#fff;color:var(--navy);border-color:#fff}
@@ -232,14 +239,15 @@ footer{background:var(--navy);color:#C9CEDB;text-align:center;padding:24px 20px;
 </style>
 <section class="sec contact" id="contact">
   <div class="wrap">
-    <h2>Book your first session</h2>
+    <img class="clogo" src="logo.png" alt="Valer.Ai logo">
+<h2>Book your first session</h2>
     <a class="big" href="tel:+12394691206">(239) 469-1206</a>
     <a class="big" href="mailto:vcarouth@gmail.com">vcarouth@gmail.com</a>
     <p class="chip">First session 20% off</p>
     <p><a class="btn fbbtn" href="https://www.facebook.com/share/152GusctyCo/" target="_blank" rel="noopener"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V8.9c0-.6.3-.9.5-.9z"/></svg>Find us on Facebook</a></p>
   </div>
 </section>
-<footer>© <span id="yr"></span> Valer.Ai Consulting · Southwest Florida</footer>
+<footer><img src="logo.png" alt="" width="46" height="40" style="height:40px;width:auto;vertical-align:middle;margin-right:8px">© <span id="yr"></span> Valer.Ai Consulting · Southwest Florida</footer>
 
 <script>
 {
