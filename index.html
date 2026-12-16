@@ -21,7 +21,7 @@ h1,h2,h3,p{margin:0}a{color:inherit}
 .wrap{max-width:1720px;margin:0 auto;padding:0 16px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 28px;border-radius:999px;font-weight:800;font-size:20px;text-decoration:none;border:3px solid var(--pink)}
 .btn.fill{background:var(--pink);color:#fff}.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-html{scroll-padding-top:80px}
+html{scroll-padding-top:110px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -276,6 +276,7 @@ const steps=[
 document.getElementById('steps').innerHTML=steps.map(([h,p],i)=>`<div class="step"><b>${i+1}</b><h3>${h}</h3><p>${p}</p></div>`).join('');
 document.getElementById('heroSteps').innerHTML=steps.map(([h,p],i)=>`<li><b>${i+1}</b><span><strong>${h}</strong>${p}</span></li>`).join('');
 document.getElementById('yr').textContent=new Date().getFullYear();
+const hdr=document.querySelector('header');const pad=()=>{document.documentElement.style.scrollPaddingTop=(hdr.offsetHeight+12)+'px'};pad();addEventListener('resize',pad);addEventListener('load',pad);
 }
 </script>
 </body>
